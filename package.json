@@ -17,14 +17,14 @@
     "effect": "4.2.1"
   },
   "devDependencies": {
-    "@effect/tsgo": "0.76.2",
+    "@effect/tsgo": "0.78.0",
     "@effect/vitest": "4.2.1",
-    "@types/bun": "1.4.4",
-    "oxfmt": "0.77.0",
+    "@types/bun": "1.5.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
-    "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   },
   "overrides": {
     "effect": "4.2.1"
